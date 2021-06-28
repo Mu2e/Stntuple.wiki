@@ -1,6 +1,6 @@
 Welcome to the Stntuple wiki!
 
-* what is STNTUPLE                                                           
+* What is STNTUPLE                                                           
 
   STNTUPLE is two things:
 
