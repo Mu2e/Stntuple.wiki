@@ -30,7 +30,7 @@ scons Stntuple
 scons -j2
 #+end_src
 * ------------------------------------------------------------------------------
-* next: [[file:./how-to-make-first-stntuple.org][how to make your first stntuple]]
+* next: [[file:How-to-make-first-stntuple][how to make your first stntuple]]
 * ------------------------------------------------------------------------------
 * back to [[file:Home][Main Page]]
 * ------------------------------------------------------------------------------
